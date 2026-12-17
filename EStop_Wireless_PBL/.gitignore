@@ -1,0 +1,80 @@
+# ==============================================================================
+# EStop_Wireless_PBL .gitignore
+# ==============================================================================
+
+# --- Secrets & Local Environment ----------------------------------------------
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+config_local.h
+
+# --- MATLAB / Simulink (01_MATLAB_Sim) ----------------------------------------
+*.asv
+*.autosave
+*.m~
+*.slxc
+*.mex*
+slprj/
+codegen/
+# Uncomment below if you do not want to track large binary .mat caches:
+# *.mat
+
+# --- ESP32 Firmware: PlatformIO / Arduino / ESP-IDF (02_Firmware_ESP32) -------
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+sdkconfig.old
+managed_components/
+dependencies.lock
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+*.d
+*.o
+.vscode/.browse*
+.vscode/ipch/
+.vscode/c_cpp_properties.json
+
+# --- LaTeX / IEEE Report & Slides (04_Report_and_Slides) ----------------------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+# Office temporary lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# --- Python / Host Scripts (if added later) -----------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- OS & Editor Noise --------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
